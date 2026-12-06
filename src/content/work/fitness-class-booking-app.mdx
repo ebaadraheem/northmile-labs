@@ -1,0 +1,53 @@
+---
+title: "Class booking app for an indoor cycling studio"
+summary: "An iOS and Android app to book classes and pick a bike, manage class packs and auto-fill waitlists, with a simple admin for the studio."
+industry: "Fitness & wellness"
+service: "mobile-apps"
+tags: ["React Native", "Bookings", "Payments", "Push notifications"]
+image: "/work/fitness-class-booking-app/app-screens.webp"
+cover: "receptionist"
+date: "2026-12-01"
+order: 10
+stack: ["React Native (Expo)", "TypeScript", "Node.js", "PostgreSQL", "Stripe", "Push notifications"]
+timeline: "8–12 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A cycling studio uses a generic booking tool that charges per member and feels clunky on phones. Members can't pick their favourite bike, waitlists are managed by hand, and some quiet classes run half empty.
+
+## Our approach
+
+1. **Book in two taps:** see live spots, pick a bike from the seat map, confirm.
+2. **Packs and memberships** bought in the app, with credits and expiry shown clearly.
+3. **Waitlists that fill themselves** when someone cancels.
+4. **Smart pushes** to members likely to fill quiet classes.
+
+<DemoVideo src="/work/fitness-class-booking-app/video.mp4" poster="/work/fitness-class-booking-app/video-poster.webp" width="1920" height="1200" label="Booking a class and choosing a bike in under 10 seconds" />
+
+## How it's built
+
+- **App:** one React Native codebase for iOS and Android.
+- **Backend:** class schedule, seat map, credits and waitlist logic with a full audit trail.
+- **Payments:** in-app purchase of packs through Stripe.
+- **Admin:** today's classes, fill rates and member management.
+
+<Screenshot src="/work/fitness-class-booking-app/app-screens.webp" width="2400" height="1500" label="Schedule, bike picker and pass screens" />
+<Screenshot src="/work/fitness-class-booking-app/studio-admin.webp" width="2400" height="1290" label="Studio admin: today's classes, fill rates and suggestions" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Faster booking and fewer no-shows thanks to reminders.
+- Higher class fill through waitlists and targeted pushes.
+- No per-member fees to a third-party platform.
+- A branded app members use every week.
+
+## What maintenance looks like
+
+Monthly updates, new iOS and Android version testing, store submissions and small feature requests.

@@ -1,0 +1,64 @@
+---
+title: "AI receptionist for a dental clinic"
+summary: "A phone and chat agent that answers after-hours calls, books cleanings into the practice calendar and hands urgent cases to staff."
+industry: "Clinics & healthcare"
+service: "ai-agents-automation"
+tags: ["AI agent", "Voice", "Scheduling", "SMS"]
+image: "/work/ai-receptionist-dental-clinic/dashboard.webp"
+cover: "receptionist"
+date: "2026-11-01"
+order: 1
+stack: ["Python", "LangGraph", "OpenAI / Anthropic API", "Twilio Voice & SMS", "Practice-management calendar API", "Azure Functions"]
+timeline: "4–6 weeks (estimate)"
+---
+
+
+## The problem
+
+A two-dentist practice gets most of its new-patient calls between 8am and 10am and after 5pm, when the front desk is either busy with patients in the chair or has gone home. Calls go to voicemail, and few callers leave a message. Each missed new-patient call is a lost first appointment and, often, years of follow-up visits.
+
+The front desk also spends a large part of the day answering the same questions: opening hours, which insurance plans are accepted, parking and the price of a cleaning.
+
+## Our approach
+
+We designed an AI receptionist with three clear jobs, and a firm rule about what it must never do.
+
+1. **Answer every call and message.** Phone, website chat and SMS go to the same agent, so patients get the same answer everywhere.
+2. **Book routine appointments.** For cleanings, check-ups and consultations, the agent collects name, phone, reason for visit and insurance, checks real availability and books the slot.
+3. **Escalate anything clinical or urgent.** Pain, swelling, bleeding or trauma is never handled by the agent. It gives the clinic's emergency guidance, then alerts the on-call staff member by SMS straight away.
+
+The agent never gives clinical advice and never stores patient health information outside the practice's own systems.
+
+<DemoVideo src="/work/ai-receptionist-dental-clinic/booking-chat.mp4" poster="/work/ai-receptionist-dental-clinic/booking-chat-poster.webp" width="1920" height="1200" label="A new patient books a cleaning through the website chat after hours" />
+
+## Architecture
+
+- **Channels:** Twilio handles the phone line and SMS. A small chat widget on the clinic website sends messages to the same agent.
+- **Agent:** A LangGraph state machine with explicit steps (greet → identify need → collect details → check availability → confirm → summarise). Explicit steps make the agent predictable and easy to test.
+- **Knowledge:** A short, approved knowledge base of hours, services, insurance plans and policies. The agent answers only from this source.
+- **Memory:** Each conversation keeps a compact structured record (patient name, request, chosen slot) instead of a long transcript. Our research on agent memory shows this keeps key facts reliable while cutting cost.
+- **Calendar:** Bookings go through the practice-management system's scheduling API, so patient data stays inside the clinic's compliant platform.
+- **Hand-off:** Escalation rules trigger SMS alerts to staff and a call-back task.
+- **Monitoring:** A dashboard shows conversations, bookings, hand-offs and any conversation the agent was unsure about, for weekly review.
+
+<Screenshot src="/work/ai-receptionist-dental-clinic/dashboard.webp" width="2400" height="1500" label="Conversation dashboard: today's calls, bookings and hand-offs" />
+<Screenshot src="/work/ai-receptionist-dental-clinic/sms-alerts.webp" width="2400" height="1500" label="SMS confirmation to the patient, and an urgent hand-off alert to the on-call dentist" />
+
+## Testing before launch
+
+We would write 100+ realistic test conversations covering common requests, unclear callers, people who change their mind and urgent cases. The agent must pass all escalation tests and book correctly before it speaks to a single real patient.
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Every call and message gets an answer, including evenings and weekends.
+- Routine bookings handled without staff involvement, freeing the front desk for patients in the clinic.
+- Urgent cases reach a staff member faster than a voicemail would.
+- A weekly view of what patients ask about, which helps the clinic improve its website and services.
+
+## What maintenance looks like
+
+Each month we review flagged conversations, update the knowledge base when prices or hours change, tune the escalation rules and send the clinic a one-page report.

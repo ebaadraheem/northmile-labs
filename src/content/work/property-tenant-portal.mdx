@@ -1,0 +1,53 @@
+---
+title: "Resident portal and maintenance tracking for a property manager"
+summary: "Residents pay rent, log repairs with photos and see updates; managers track every request from report to done."
+industry: "Property management"
+service: "web-applications-websites"
+tags: ["Customer portal", "Payments", "Maintenance", "Mobile web"]
+image: "/work/property-tenant-portal/tenant-portal.webp"
+cover: "shop"
+date: "2026-12-01"
+order: 9
+stack: ["Next.js", "TypeScript", "PostgreSQL", "Stripe ACH", "Azure", "Twilio SMS"]
+timeline: "8–12 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A company managing 126 units across four buildings collects rent by check and takes repair requests by phone, text and email. Requests get lost, residents chase updates, and nobody can see how long repairs take.
+
+## Our approach
+
+1. **One resident portal** for rent, AutoPay, receipts, documents and building notices.
+2. **Repair requests in 30 seconds:** category, description, photos and entry permission.
+3. **A manager board** to assign vendors, schedule visits and close jobs with invoices attached.
+4. **Automatic updates** to residents at every step.
+
+<DemoVideo src="/work/property-tenant-portal/video.mp4" poster="/work/property-tenant-portal/video-poster.webp" width="1920" height="1200" label="A resident reports a dripping faucet with a photo and gets a visit scheduled" />
+
+## How it's built
+
+- **Portal:** mobile-first web app, installable on phones, with secure sign-in.
+- **Payments:** bank-transfer rent with AutoPay and receipts.
+- **Requests:** workflow from new → scheduled → in progress → done, with vendor assignment.
+- **Reporting:** rent collected, online payment share and average time to fix.
+
+<Screenshot src="/work/property-tenant-portal/tenant-portal.webp" width="2400" height="1140" label="Resident home: rent, requests, payments and building notices" />
+<Screenshot src="/work/property-tenant-portal/manager-board.webp" width="2400" height="1410" label="Manager's requests board across all buildings" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Faster, more reliable rent collection with AutoPay.
+- Every repair tracked; nothing lost in an inbox.
+- Residents informed without calling the office.
+- Clear numbers on repair times and vendor performance.
+
+## What maintenance looks like
+
+Monthly security updates, payment monitoring, small feature requests and a quarterly review with the manager.

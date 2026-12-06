@@ -1,0 +1,53 @@
+---
+title: "Ongoing maintenance for a field inspection app"
+summary: "Crash monitoring, OS readiness testing, staged releases and store submissions for an iOS and Android app used by 1,900 inspectors."
+industry: "Field inspections"
+service: "maintenance-hosting-support"
+tags: ["App maintenance", "Releases", "Crash monitoring", "OS updates"]
+image: "/work/mobile-app-maintenance/app-health.webp"
+cover: "inventory"
+date: "2026-12-01"
+order: 21
+stack: ["React Native", "Crash reporting", "CI/CD", "TestFlight / Play testing", "App Store Connect", "Google Play Console"]
+timeline: "2-week takeover, then monthly"
+---
+
+
+
+## The problem
+
+An inspection company's app works, but every new iOS or Android version risks breaking the camera or background uploads. Releases are irregular and crashes are only noticed when inspectors complain.
+
+## Our approach
+
+1. **Watch app health:** crash-free users, store ratings and open issues.
+2. **Test new OS versions early,** in beta, before inspectors upgrade.
+3. **Release safely:** automated tests, real-device testing, beta testers, then staged rollout.
+4. **Handle the stores:** submissions, review responses and release notes.
+
+<DemoVideo src="/work/mobile-app-maintenance/video.mp4" poster="/work/mobile-app-maintenance/video-poster.webp" width="2160" height="1215" label="Release 3.8.2 goes from build to 100% rollout" />
+
+## How it's built
+
+- **Pipeline:** automated builds and tests on every change.
+- **Testing:** simulators plus a set of real devices, including beta OS versions.
+- **Rollout:** 10% → 50% → 100%, halted automatically if crash rates rise.
+- **Reporting:** monthly health report and roadmap.
+
+<Screenshot src="/work/mobile-app-maintenance/app-health.webp" width="2400" height="1050" label="App health: crash-free users, releases and OS readiness" />
+<Screenshot src="/work/mobile-app-maintenance/release-pipeline.webp" width="2400" height="960" label="A release moving through the pipeline to 100% rollout" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Fewer crashes and better store ratings.
+- No surprises when Apple or Google release a new OS.
+- Predictable, low-risk releases.
+- A clear record of every change.
+
+## What maintenance looks like
+
+This is the maintenance plan itself: monitoring, OS testing, releases, store management and monthly reporting.

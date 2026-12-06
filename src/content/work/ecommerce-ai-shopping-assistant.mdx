@@ -1,0 +1,55 @@
+---
+title: "E-commerce store with an AI shopping assistant"
+summary: "A fast online store for a specialty retailer, with an assistant that answers product questions and an admin dashboard for orders and stock."
+industry: "E-commerce & retail"
+service: "web-applications-websites"
+tags: ["Next.js", "E-commerce", "AI assistant", "Dashboard"]
+image: "/work/ecommerce-ai-shopping-assistant/product-assistant.webp"
+cover: "shop"
+date: "2026-11-01"
+order: 2
+stack: ["Next.js", "TypeScript", "PostgreSQL", "Stripe", "OpenAI / Anthropic API", "Vercel", "Azure Blob Storage"]
+timeline: "6–8 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A specialty coffee-equipment retailer sells through an outdated store that is slow on mobile. Shoppers email with the same questions: "Which grinder works with my machine?", "Is this in stock?", "Where is my order?". The owner answers them in the evening, often the next day, and some customers buy elsewhere in the meantime.
+
+The back office is a mix of the store admin, a stock spreadsheet and an inbox.
+
+## Our approach
+
+- **Rebuild the store for speed.** Product and category pages are generated ahead of time and served from a global edge network, so they load quickly on mobile.
+- **Add a shopping assistant.** A chat assistant answers compatibility, sizing and delivery questions using the product catalogue and store policies. It recommends products with direct "add to cart" links and checks order status after verifying the customer's email and order number.
+- **One admin dashboard.** Orders, stock, returns and assistant conversations in one place.
+
+<DemoVideo src="/work/ecommerce-ai-shopping-assistant/assistant-demo.mp4" poster="/work/ecommerce-ai-shopping-assistant/assistant-demo-poster.webp" width="2160" height="1350" label="The assistant answers a compatibility question, adds an accessory to the cart and gives a delivery estimate" />
+
+## Architecture
+
+- **Storefront:** Next.js with static generation for catalogue pages and server rendering for cart and checkout.
+- **Payments:** Stripe Checkout, with Stripe webhooks updating order status.
+- **Database:** PostgreSQL for products, variants, stock levels and orders.
+- **Assistant:** Retrieval over the product catalogue and policy pages, with strict rules: it only recommends products that exist and are in stock, and hands off to email for refunds or complaints.
+- **Admin:** A protected dashboard with role-based access for the owner and staff, including low-stock alerts and CSV export.
+
+<Screenshot src="/work/ecommerce-ai-shopping-assistant/product-assistant.webp" width="2160" height="1350" label="Product page with the shopping assistant open" />
+<Screenshot src="/work/ecommerce-ai-shopping-assistant/admin.webp" width="2400" height="1320" label="Admin dashboard: orders, stock alerts and what shoppers ask the assistant" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Faster product pages on mobile, which supports conversion and search visibility.
+- Product questions answered instantly, at any hour.
+- Fewer "where is my order?" emails, because the assistant can check status.
+- One dashboard instead of a store admin, a spreadsheet and an inbox.
+
+## What maintenance looks like
+
+Monthly dependency and security updates, uptime monitoring, assistant tuning based on unanswered questions, and small store changes such as new collections or banners.

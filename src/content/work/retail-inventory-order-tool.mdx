@@ -1,0 +1,57 @@
+---
+title: "Inventory and order tool for a retail shop"
+summary: "A simple web tool and companion mobile app that replaces stock spreadsheets, tracks purchase orders and shows what to reorder."
+industry: "E-commerce & retail"
+service: "custom-internal-software"
+tags: ["Internal tool", "Inventory", "React Native", "Reports"]
+image: "/work/retail-inventory-order-tool/reorder-list.webp"
+cover: "inventory"
+date: "2026-11-01"
+order: 3
+stack: ["Next.js", "React Native (Expo)", "Node.js", "PostgreSQL", "Azure App Service", "Barcode scanning"]
+timeline: "6–10 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A home-goods shop with one store and an online channel tracks stock in a shared spreadsheet. Counts drift, popular items sell out without warning, and slow items tie up cash. Purchase orders live in email threads, so nobody is sure what has been ordered or when it will arrive.
+
+## Our approach
+
+We kept the scope tight: one tool that answers three questions every day.
+
+1. **What do we have?** Live stock by item and location, updated by sales and deliveries.
+2. **What should we reorder?** Reorder points per item, and a daily list of items below them.
+3. **What is on its way?** Purchase orders with status, expected dates and partial deliveries.
+
+A companion mobile app lets staff count stock and receive deliveries by scanning barcodes with a phone.
+
+<DemoVideo src="/work/retail-inventory-order-tool/stock-count.mp4" poster="/work/retail-inventory-order-tool/stock-count-poster.webp" width="1920" height="1200" label="A stock count on the phone updates the live dashboard as each item is confirmed" />
+
+## Architecture
+
+- **Web app:** Next.js dashboard for owners and managers, with role-based permissions.
+- **Mobile app:** React Native (Expo) app for stock counts and receiving, with offline support for the stockroom.
+- **Backend:** Node.js API and PostgreSQL, with a full history of every stock movement for auditing.
+- **Integrations:** Sales imported from the online store and point-of-sale system via their APIs or scheduled CSV import.
+- **Reports:** Stock value, sell-through, slow movers and supplier lead times, exportable to CSV.
+
+<Screenshot src="/work/retail-inventory-order-tool/reorder-list.webp" width="2400" height="1260" label="Reorder list with suggested quantities and open purchase orders" />
+<Screenshot src="/work/retail-inventory-order-tool/mobile-count.webp" width="1920" height="1200" label="Mobile stock count with barcode scanning, syncing to the dashboard" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- One trusted stock number instead of several spreadsheets.
+- Fewer stock-outs on best sellers thanks to daily reorder lists.
+- Faster stock counts and deliveries with phone scanning.
+- Clear visibility of what is on order and when it will arrive.
+
+## What maintenance looks like
+
+Monthly updates and backups, mobile app compatibility updates for new iOS and Android versions, and small improvements such as new reports.

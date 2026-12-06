@@ -1,0 +1,52 @@
+---
+title: "Invoice and receipt processing for an accounting firm"
+summary: "Documents from email and a client portal are read automatically, checked, and queued for one-click approval and export."
+industry: "Professional services"
+service: "ai-agents-automation"
+tags: ["Document AI", "Automation", "Review queue", "Accounting export"]
+image: "/work/invoice-processing-accounting/inbox.webp"
+cover: "inventory"
+date: "2026-12-01"
+order: 6
+stack: ["Python", "Vision-capable LLM API", "Azure Blob Storage", "PostgreSQL", "Next.js", "Accounting software API"]
+timeline: "4–8 weeks (estimate)"
+---
+
+
+## The problem
+
+A small bookkeeping firm handles invoices and receipts for 60 clients. Staff re-type vendor names, dates, amounts and tax from PDFs and phone photos, which is slow, error-prone and piles up at month end.
+
+## Our approach
+
+1. **Collect documents automatically** from a shared inbox and a simple client upload portal.
+2. **Extract the fields** that matter: vendor, invoice number, dates, line items, tax and total.
+3. **Check the maths.** Line items plus tax must equal the total; anything that doesn't add up, or a vendor never seen before, goes to a person.
+4. **Approve and export** high-confidence documents in batches to the accounting system.
+
+<DemoVideo src="/work/invoice-processing-accounting/video.mp4" poster="/work/invoice-processing-accounting/video-poster.webp" width="2160" height="1350" label="New documents are read, checked and approved in one batch" />
+
+## How it's built
+
+- **Extraction:** a vision-capable model reads PDFs and photos; results are validated with plain rules, not just trusted.
+- **Confidence scoring:** per field, with the reason for any low score shown to the reviewer.
+- **Review UI:** the document and extracted fields side by side, with one-click fixes.
+- **Audit trail:** who approved what, and the original file kept with every record.
+
+<Screenshot src="/work/invoice-processing-accounting/inbox.webp" width="2400" height="1350" label="The document inbox: read, checked and ready to approve" />
+<Screenshot src="/work/invoice-processing-accounting/review.webp" width="2400" height="1350" label="A low-confidence invoice: the totals don't match, so a person confirms" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Most documents approved in a click instead of typed.
+- Errors caught by arithmetic checks before they reach the books.
+- Month-end backlogs shrink.
+- A searchable record of every document and approval.
+
+## What maintenance looks like
+
+Monthly accuracy review, new vendor rules, and updates when clients' document formats change.

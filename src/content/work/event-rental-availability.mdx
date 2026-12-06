@@ -1,0 +1,53 @@
+---
+title: "Availability calendar and delivery planning for an event rental company"
+summary: "Live stock by day, automatic double-booking checks and delivery sheets for every truck."
+industry: "Events & rentals"
+service: "custom-internal-software"
+tags: ["Internal tool", "Availability", "Bookings", "Logistics"]
+image: "/work/event-rental-availability/availability.webp"
+cover: "inventory"
+date: "2026-12-01"
+order: 15
+stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Maps API", "Stripe"]
+timeline: "8–10 weeks (estimate)"
+---
+
+
+
+## The problem
+
+An event rental company books chairs, tables, marquees and lighting from a shared spreadsheet. On busy weekends items get double-booked, and drivers work from handwritten notes.
+
+## Our approach
+
+1. **An availability calendar** showing every item and booking by day.
+2. **Automatic checks** when quoting: what's free, what's short, and smart alternatives.
+3. **Delivery and collection sheets** per truck, with load checklists and client notes.
+4. **Online deposits** to confirm bookings.
+
+<DemoVideo src="/work/event-rental-availability/video.mp4" poster="/work/event-rental-availability/video-poster.webp" width="2160" height="1350" label="A new booking is checked, adjusted and confirmed without a double-booking" />
+
+## How it's built
+
+- **Inventory model:** stock per item, with holds, bookings, returns and maintenance.
+- **Booking engine:** date-range availability and conflict detection.
+- **Logistics:** route sheets per truck and ETA texts to clients.
+- **Payments:** deposit links and balance tracking.
+
+<Screenshot src="/work/event-rental-availability/availability.webp" width="2400" height="1020" label="Availability calendar for the week" />
+<Screenshot src="/work/event-rental-availability/deliveries.webp" width="2400" height="960" label="Saturday's delivery route with load checklist and client notes" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- No more double-booked weekends.
+- Faster, more confident quotes.
+- Drivers with clear, complete instructions.
+- Better use of stock on busy dates.
+
+## What maintenance looks like
+
+Monthly updates and backups, new item categories and seasonal pricing changes.

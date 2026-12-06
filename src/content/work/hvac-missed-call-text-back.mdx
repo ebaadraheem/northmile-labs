@@ -1,0 +1,52 @@
+---
+title: "Missed-call text-back for an HVAC company"
+summary: "When a call goes unanswered, an AI agent texts back within seconds, qualifies the job and books it into the technician schedule."
+industry: "Home services"
+service: "ai-agents-automation"
+tags: ["AI agent", "SMS", "Scheduling", "Lead capture"]
+image: "/work/hvac-missed-call-text-back/dashboard.webp"
+cover: "receptionist"
+date: "2026-12-01"
+order: 4
+stack: ["Python", "LangGraph", "OpenAI / Anthropic API", "Twilio SMS", "Field-service scheduling API", "Next.js dashboard"]
+timeline: "3–5 weeks (estimate)"
+---
+
+
+## The problem
+
+A heating and cooling company with four technicians misses calls all day, because the owner and techs are on jobs. Most missed callers never leave a voicemail; they ring the next company on the list. Evening and weekend calls during heat waves are the most valuable and the most likely to be missed.
+
+## Our approach
+
+1. **Reply in seconds.** The moment a call is missed, the agent sends a friendly text from the business number.
+2. **Qualify like the office would.** It asks about the system, its age and the urgency, using the company's own question list and service area.
+3. **Offer a real slot.** It checks the technician calendar, quotes the approved diagnostic fee and books the visit.
+4. **Escalate what matters.** Leaks, no heat in winter or anything unusual goes straight to the on-call tech by SMS.
+
+<DemoVideo src="/work/hvac-missed-call-text-back/video.mp4" poster="/work/hvac-missed-call-text-back/video-poster.webp" width="1920" height="1200" label="A missed call turns into a booked job by text, start to finish" />
+
+## How it's built
+
+- **Telephony:** a missed-call webhook from the phone provider triggers the agent.
+- **Agent:** explicit conversation steps with guardrails; it can only quote prices from an approved list.
+- **Scheduling:** two-way sync with the field-service calendar, so bookings land with job notes for the tech.
+- **Dashboard:** every lead with source, urgency, outcome and an AI summary.
+
+<Screenshot src="/work/hvac-missed-call-text-back/dashboard.webp" width="2400" height="1410" label="Lead inbox: every missed call, web form and ad lead with urgency and outcome" />
+<Screenshot src="/work/hvac-missed-call-text-back/phones.webp" width="2400" height="1500" label="The customer's text conversation, and the job as the technician sees it next morning" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Every missed call gets a reply within seconds, day or night.
+- More of those callers booked, instead of lost to competitors.
+- Technicians arrive knowing the system, age and symptoms.
+- A clear view of where leads come from and which ones convert.
+
+## What maintenance looks like
+
+Monthly review of conversations, price list and service-area updates, seasonal question changes (cooling vs heating) and a short report.

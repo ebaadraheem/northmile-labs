@@ -1,0 +1,53 @@
+---
+title: "Job board and text approvals for an auto repair shop"
+summary: "Every car in the shop on one board, from check-in to pickup, with estimates approved by customers through a text link."
+industry: "Auto services"
+service: "custom-internal-software"
+tags: ["Internal tool", "Kanban", "SMS approvals", "Estimates"]
+image: "/work/auto-repair-job-board/job-board.webp"
+cover: "inventory"
+date: "2026-12-01"
+order: 13
+stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Twilio SMS", "Azure"]
+timeline: "6–8 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A four-bay repair shop tracks jobs on a whiteboard and calls customers to approve estimates. Calls go unanswered, cars sit waiting, and nobody can see at a glance what's blocking each bay.
+
+## Our approach
+
+1. **A live job board** with columns from checked in to ready for pickup.
+2. **Estimates with photos** texted to the customer, approved with one tap.
+3. **Automatic status texts** so customers stop calling to ask.
+4. **Simple numbers:** cars in the shop, waiting on approval, approved value today.
+
+<DemoVideo src="/work/auto-repair-job-board/video.mp4" poster="/work/auto-repair-job-board/video-poster.webp" width="2160" height="1350" label="A customer approves an estimate by text and the car moves into repair" />
+
+## How it's built
+
+- **Web app:** board on the shop TV and tablets, detail view for service writers.
+- **Estimates:** parts and labour lines, inspection photos, approval link with audit trail.
+- **Messaging:** two-way SMS with templates.
+- **History:** every vehicle's visits and reminders for the next service.
+
+<Screenshot src="/work/auto-repair-job-board/job-board.webp" width="2400" height="960" label="The shop board: every vehicle and what it's waiting on" />
+<Screenshot src="/work/auto-repair-job-board/job-detail.webp" width="2400" height="1080" label="Job detail: estimate, inspection photos and timeline" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Faster approvals and fewer idle bays.
+- Fewer "is my car ready?" calls.
+- Clear visibility for the owner.
+- Estimates backed by photos, which builds trust.
+
+## What maintenance looks like
+
+Monthly updates and backups, new estimate templates and small workflow changes.

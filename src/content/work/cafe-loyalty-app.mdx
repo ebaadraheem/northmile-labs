@@ -1,0 +1,53 @@
+---
+title: "Order-ahead and loyalty app for a café"
+summary: "Customers reorder their usual in one tap, add a morning deal, pick up without queuing and collect digital stamps."
+industry: "Restaurants & hospitality"
+service: "mobile-apps"
+tags: ["React Native", "Order ahead", "Loyalty", "Analytics"]
+image: "/work/cafe-loyalty-app/app-screens.webp"
+cover: "shop"
+date: "2026-12-01"
+order: 12
+stack: ["React Native (Expo)", "TypeScript", "Node.js", "PostgreSQL", "Stripe", "POS integration"]
+timeline: "8–10 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A two-location café has a long queue between 8 and 10 AM, and some regulars leave rather than wait. Paper stamp cards get lost, and the owner has no way to reach customers with an offer.
+
+## Our approach
+
+1. **Order ahead** with saved favourites and a pickup time.
+2. **Digital stamps** that add themselves with every order.
+3. **Morning offers** that lift the average order.
+4. **An owner dashboard** with peak times, top items and win-back campaigns.
+
+<DemoVideo src="/work/cafe-loyalty-app/video.mp4" poster="/work/cafe-loyalty-app/video-poster.webp" width="1920" height="1200" label="Reordering the usual, adding a pastry deal and collecting a stamp" />
+
+## How it's built
+
+- **App:** React Native for iOS and Android.
+- **Orders:** sent to the point-of-sale and a barista screen, with live status to the customer.
+- **Loyalty:** stamp and reward logic on the server, so it can't be gamed.
+- **Messaging:** push offers to segments such as lapsed regulars.
+
+<Screenshot src="/work/cafe-loyalty-app/app-screens.webp" width="2400" height="1500" label="Home and rewards, order ahead, and live order status" />
+<Screenshot src="/work/cafe-loyalty-app/owner-dashboard.webp" width="2400" height="1350" label="Owner dashboard: app orders by hour and top items" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Shorter morning queues.
+- Higher average order with simple offers.
+- Regulars come back more often with digital rewards.
+- A direct way to reach customers.
+
+## What maintenance looks like
+
+Monthly updates, menu and offer changes, OS testing and store submissions.

@@ -1,0 +1,53 @@
+---
+title: "Field app for a residential cleaning company"
+summary: "Cleaners see their day, tick off room-by-room checklists with photos and collect a client signature; the office watches progress live."
+industry: "Cleaning services"
+service: "mobile-apps"
+tags: ["React Native", "Offline", "Photos", "Dispatch"]
+image: "/work/field-service-cleaning-app/app-screens.webp"
+cover: "inventory"
+date: "2026-12-01"
+order: 11
+stack: ["React Native (Expo)", "TypeScript", "Node.js", "PostgreSQL", "Azure Blob Storage", "Maps API"]
+timeline: "8–10 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A cleaning company with six cleaners runs on WhatsApp messages and paper job sheets. Access notes get missed, clients dispute what was cleaned, and the office can't see who is running late.
+
+## Our approach
+
+1. **One list of today's jobs** with addresses, access codes and notes.
+2. **Checklists and before/after photos** per room, working offline.
+3. **Client sign-off on the phone**, with a photo report emailed automatically.
+4. **A live dispatch view** of who is on site, driving or late.
+
+<DemoVideo src="/work/field-service-cleaning-app/video.mp4" poster="/work/field-service-cleaning-app/video-poster.webp" width="1920" height="1200" label="Completing a deep clean: checklist, photos, signature and report" />
+
+## How it's built
+
+- **App:** offline-first React Native; syncs when signal returns.
+- **Media:** compressed photo uploads to private cloud storage.
+- **Dispatch:** live job status and map for the office.
+- **Reports:** automatic PDF summary per job.
+
+<Screenshot src="/work/field-service-cleaning-app/app-screens.webp" width="2400" height="1500" label="Jobs, checklist with photos, and client sign-off" />
+<Screenshot src="/work/field-service-cleaning-app/dispatch.webp" width="2400" height="1290" label="Office dispatch: live map and job progress" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Fewer disputes, thanks to photo reports.
+- No missed access notes or tasks.
+- The office knows about delays before clients call.
+- Paper job sheets gone.
+
+## What maintenance looks like
+
+Monthly app updates, OS compatibility testing, checklist changes and support for new cleaners.

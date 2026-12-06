@@ -1,0 +1,53 @@
+---
+title: "Lead qualification agent for a real-estate brokerage"
+summary: "A website and portal assistant that answers listing questions, checks finance and timeline, and books viewings straight into agent calendars."
+industry: "Real estate"
+service: "ai-agents-automation"
+tags: ["AI agent", "Web chat", "CRM", "Calendar"]
+image: "/work/real-estate-lead-qualifier/leads.webp"
+cover: "receptionist"
+date: "2026-12-01"
+order: 5
+stack: ["Next.js", "OpenAI / Anthropic API", "LangGraph", "CRM API", "Google / Microsoft calendar", "PostgreSQL"]
+timeline: "4–6 weeks (estimate)"
+---
+
+
+
+## The problem
+
+A 12-agent brokerage receives enquiries from its website, property portals and WhatsApp faster than agents can reply. Hot buyers wait hours for an answer, while agents spend time on people who are a year away from buying.
+
+## Our approach
+
+1. **Answer listing questions instantly** from the listing data: price, rooms, schools, parking, availability.
+2. **Qualify politely:** buying or renting, finance status, budget, timeline and must-haves.
+3. **Book viewings** in the listing agent's real calendar, and send a confirmation.
+4. **Score and route** every lead, and put early-stage buyers into a useful monthly listings email instead of a sales call.
+
+<DemoVideo src="/work/real-estate-lead-qualifier/video.mp4" poster="/work/real-estate-lead-qualifier/video-poster.webp" width="2160" height="1350" label="A buyer asks about a listing and books a Saturday viewing in under a minute" />
+
+## How it's built
+
+- **Channels:** website chat widget, portal email parsing and WhatsApp Business.
+- **Knowledge:** live listing feed, so answers never go stale.
+- **CRM sync:** contact, score, transcript summary and viewing created automatically.
+- **Rules:** the brokerage sets which questions to ask and which agent gets which area.
+
+<Screenshot src="/work/real-estate-lead-qualifier/leads.webp" width="2400" height="1350" label="Leads ranked by score, with the qualification summary and suggested next step" />
+<Screenshot src="/work/real-estate-lead-qualifier/listing-chat.webp" width="2160" height="1350" label="The assistant on a listing page after booking a viewing" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Every enquiry answered within seconds, including evenings.
+- Agents spend their time on qualified buyers and sellers.
+- Viewings booked without phone tag.
+- Consistent notes in the CRM for every lead.
+
+## What maintenance looks like
+
+Monthly tuning of questions and routing, checks on the listing feed, and a report on lead sources and conversion.

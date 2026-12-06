@@ -1,0 +1,53 @@
+---
+title: "Monitoring and monthly care for an online store"
+summary: "Uptime and checkout checks every minute, fast incident response, safe updates and a plain-English monthly report."
+industry: "E-commerce & retail"
+service: "maintenance-hosting-support"
+tags: ["Monitoring", "Incident response", "Updates", "Reports"]
+image: "/work/ecommerce-uptime-monitoring/status.webp"
+cover: "inventory"
+date: "2026-12-01"
+order: 19
+stack: ["Next.js", "Vercel", "Uptime monitoring", "Error tracking", "Stripe", "GitHub"]
+timeline: "1 week to onboard, then monthly"
+---
+
+
+
+## The problem
+
+A small online clothing store only finds out about problems when customers email. A broken checkout on a Saturday night can cost a weekend of sales before anyone notices.
+
+## Our approach
+
+1. **Check what matters every minute:** homepage, product pages, checkout, payments, emails, SSL and backups.
+2. **Alert a person, fast,** with a clear owner and response time.
+3. **Fix safely:** test on a copy, roll back if needed, and pin risky dependencies.
+4. **Explain it plainly** in a monthly report.
+
+<DemoVideo src="/work/ecommerce-uptime-monitoring/video.mp4" poster="/work/ecommerce-uptime-monitoring/video-poster.webp" width="2160" height="1350" label="A checkout incident detected, fixed and explained in 14 minutes" />
+
+## How it's built
+
+- **Monitoring:** synthetic checks from several regions, including a test checkout.
+- **Alerting:** SMS and chat alerts with an on-call rota.
+- **Deploys:** preview environments and instant rollback.
+- **Backups:** nightly, with monthly restore tests.
+
+<Screenshot src="/work/ecommerce-uptime-monitoring/status.webp" width="2400" height="1350" label="Status dashboard: checks, response time and incident log" />
+<Screenshot src="/work/ecommerce-uptime-monitoring/monthly-report.webp" width="2400" height="1170" label="The monthly care report the store owner receives" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- Problems caught before customers notice.
+- Short, well-handled incidents.
+- Updates applied regularly and safely.
+- An owner who knows exactly what was done.
+
+## What maintenance looks like
+
+This is the maintenance plan itself: monitoring, updates, backups, small changes and the monthly report.

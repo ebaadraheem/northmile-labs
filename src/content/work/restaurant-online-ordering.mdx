@@ -1,0 +1,52 @@
+---
+title: "Website and direct online ordering for a restaurant"
+summary: "A fast restaurant website with its own ordering, live order status and a built-in rewards program, so fewer orders go through high-commission apps."
+industry: "Restaurants & hospitality"
+service: "web-applications-websites"
+tags: ["Next.js", "Online ordering", "Payments", "Kitchen display"]
+image: "/work/restaurant-online-ordering/website.webp"
+cover: "shop"
+date: "2026-12-01"
+order: 7
+stack: ["Next.js", "TypeScript", "PostgreSQL", "Stripe", "Twilio SMS", "Vercel"]
+timeline: "5–8 weeks (estimate)"
+---
+
+
+## The problem
+
+A busy curry and grill restaurant takes a third of its orders through delivery marketplaces that charge high commission. Its own website is slow, the menu is a PDF, and phone orders tie up staff during the dinner rush.
+
+## Our approach
+
+1. **A fast, photo-led website** with the menu as real pages, good for search and quick on phones.
+2. **Direct ordering** for pickup and local delivery, with spice levels, sides and saved cards.
+3. **A kitchen board** that shows new, preparing and ready orders with timers.
+4. **Rewards built in:** every 8th order earns a free main, which brings customers back to order direct.
+
+<DemoVideo src="/work/restaurant-online-ordering/video.mp4" poster="/work/restaurant-online-ordering/video-poster.webp" width="1920" height="1200" label="Ordering a dish for pickup on a phone, from menu to confirmation" />
+
+## How it's built
+
+- **Storefront:** Next.js pages generated ahead of time; menu edits publish instantly.
+- **Ordering + payments:** Stripe checkout, tax and tips, with order webhooks.
+- **Kitchen display:** a tablet view that updates live, plus SMS updates to customers.
+- **Admin:** menu, stock-outs, prep time and online-ordering pause switch.
+
+<Screenshot src="/work/restaurant-online-ordering/website.webp" width="2160" height="1350" label="Homepage: clear call to order direct, hours and benefits" />
+<Screenshot src="/work/restaurant-online-ordering/kitchen.webp" width="2400" height="1410" label="Kitchen board during Friday dinner service" />
+
+## Expected outcomes
+
+<Callout tone="note">
+These are the outcomes this design is built to achieve, not measured results from a client.
+</Callout>
+
+- More orders placed direct, with no marketplace commission.
+- Fewer phone orders during service.
+- Customers see exactly when food is ready.
+- A rewards program that encourages repeat direct orders.
+
+## What maintenance looks like
+
+Monthly updates, menu and price changes on request, payment and SMS monitoring, and a sales summary.
