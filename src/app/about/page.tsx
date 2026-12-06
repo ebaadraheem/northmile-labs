@@ -12,7 +12,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 export const metadata = buildMetadata({
   title: "About Northmile Labs",
   description:
-    "Northmile Labs is a founder-led software and AI agency based in Pakistan, working US hours. Meet founder Ebaad Raheem, software engineer and AI researcher.",
+    "Northmile Labs is a founder-led software and AI agency based in Pakistan, working in your time zone. Meet founder Ebaad Raheem, software engineer and AI researcher.",
   path: "/about",
 });
 

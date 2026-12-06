@@ -34,11 +34,11 @@ export const briefFields: Field[] = [
   {
     type: "select", name: "budget", label: "Budget range (USD)", required: true, half: true,
     options: [
-      { value: "under-5k", label: "Under $5,000" },
-      { value: "5-10k", label: "$5,000 – $10,000" },
+      { value: "under-1k", label: "Under $1,000" },
+      { value: "1-3k", label: "$1,000 – $3,000" },
+      { value: "3-10k", label: "$3,000 – $10,000" },
       { value: "10-25k", label: "$10,000 – $25,000" },
-      { value: "25-50k", label: "$25,000 – $50,000" },
-      { value: "50k-plus", label: "$50,000+" },
+      { value: "25k-plus", label: "$25,000+" },
       { value: "monthly", label: "Monthly plan / retainer" },
       { value: "not-sure", label: "Not sure yet" },
     ],

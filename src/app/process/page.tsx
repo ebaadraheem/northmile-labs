@@ -10,7 +10,7 @@ import { site } from "@/config/site";
 export const metadata = buildMetadata({
   title: "Our process",
   description:
-    "How Northmile Labs works: discover, plan with a fixed quote, build in weekly sprints with demos, launch, then maintain and improve. Clear communication in US business hours.",
+    "How Northmile Labs works: discover, plan with a fixed quote, build in weekly sprints with demos, launch, then maintain and improve. Clear communication in your time zone.",
   path: "/process",
 });
 

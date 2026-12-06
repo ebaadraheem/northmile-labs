@@ -16,12 +16,12 @@ export const organizationJsonLd = () => ({
   areaServed: ["US", "GB", "EU", "AE", "SA", "QA"],
   address: { "@type": "PostalAddress", addressCountry: "PK" },
   ...(isUnfilled(contact.email) ? {} : { email: contact.email }),
-  sameAs: clean([social.linkedin, social.instagram, social.facebook]),
+  sameAs: clean([social.linkedin, social.instagram, social.x]),
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "sales",
     availableLanguage: ["English", "Urdu"],
-    ...(isUnfilled(contact.usPhone) ? {} : { telephone: contact.usPhone }),
+    ...(isUnfilled(contact.whatsappNumber) ? {} : { telephone: contact.whatsappNumber.replace(/\s/g, "") }),
   },
 });
 

@@ -102,7 +102,7 @@ export function AiAgentPlanCard() {
 
 export function ComparisonTable() {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-line">
+    <div className="relative overflow-x-auto rounded-2xl border border-line">
       <table className="w-full min-w-[640px] border-collapse text-left text-sm">
         <caption className="sr-only">Comparison of Launch, Growth and Partner engagement models</caption>
         <thead className="bg-surface-2">

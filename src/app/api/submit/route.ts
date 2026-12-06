@@ -12,7 +12,7 @@ const LABELS: Record<string, string> = {
   careers: "New careers application",
 };
 const MAX_FIELD = 5000;
-const MIN_ELAPSED_MS = 2500; // humans take longer than this to fill a form
+const MIN_ELAPSED_MS = 1500; // humans take longer than this to fill a form
 
 // Very small in-memory rate limit (per server instance). Use a KV store for stronger limits.
 const hits = new Map<string, number[]>();
@@ -38,7 +38,8 @@ export async function POST(req: Request) {
   if (!LABELS[form]) return NextResponse.json({ error: "Unknown form." }, { status: 400 });
 
   // Spam checks: honeypot filled or submitted implausibly fast → pretend success, drop silently.
-  if (String(body.company_website ?? "").trim() || Number(body._elapsed ?? 0) < MIN_ELAPSED_MS) {
+  if (String(body.hp_nm_check ?? "").trim() || Number(body._elapsed ?? 0) < MIN_ELAPSED_MS) {
+    console.warn("[form] dropped as spam", { form, elapsed: body._elapsed });
     return NextResponse.json({ ok: true });
   }
 
@@ -47,7 +48,7 @@ export async function POST(req: Request) {
 
   const fields: Record<string, string> = {};
   for (const [k, v] of Object.entries(body)) {
-    if (k.startsWith("_") || k === "company_website") continue;
+    if (k.startsWith("_") || k === "hp_nm_check") continue;
     fields[k] = String(v ?? "").slice(0, MAX_FIELD).trim();
   }
   const email = fields.email ?? "";

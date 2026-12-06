@@ -152,7 +152,7 @@ export const tiers: Tier[] = [
       "Founder as your technical lead",
       "Roadmap planning each quarter",
       "Specialists added as needed",
-      "Same-day responses in US hours",
+      "Same-day responses in your time zone",
     ],
     cta: "Discuss a partnership",
   },

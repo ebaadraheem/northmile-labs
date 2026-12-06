@@ -21,7 +21,7 @@ export const faqs: Faq[] = [
   {
     category: "Pricing & payment",
     q: "Why are you more affordable than US agencies?",
-    a: "Our team is based in Pakistan, where costs are lower, and we keep overheads small. You get the same modern technology and US-hours communication at a lower price. We compete on value, not on cutting corners.",
+    a: "Our team is based in Pakistan, where costs are lower, and we keep overheads small. You get the same modern technology and communication in your time zone at a lower price. We compete on value, not on cutting corners.",
   },
   {
     category: "Pricing & payment",
@@ -70,7 +70,7 @@ export const faqs: Faq[] = [
   {
     category: "Ownership & legal",
     q: "How do you handle my data and my customers' data?",
-    a: "We only access what we need, use reputable cloud providers, and keep sensitive data inside the platforms that are meant to hold it. For healthcare clients, we work with HIPAA-aware vendors and keep patient data inside compliant platforms.",
+    a: "We only access what we need, use reputable cloud providers, and keep sensitive data inside the platforms that are meant to hold it. For healthcare and other regulated clients, we keep sensitive data inside platforms suitable for that use, and agree the necessary data-protection terms before any such data is involved.",
   },
   // Communication
    {

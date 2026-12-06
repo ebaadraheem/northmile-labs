@@ -65,12 +65,12 @@ export function Footer() {
             </li>
           </ul>
           <ul className="mt-6 flex gap-2" aria-label="Social media">
-            {socials.map((s) => (
+            {socials.filter((s) => !isUnfilled(s.href)).map((s) => (
               <li key={s.label}>
                 <a
-                  href={isUnfilled(s.href) ? "#" : s.href}
+                  href={s.href}
                   aria-label={`Northmile Labs on ${s.label}`}
-                  target={isUnfilled(s.href) ? undefined : "_blank"}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line text-muted transition-colors hover:border-accent/60 hover:text-accent"
                 >

@@ -56,7 +56,7 @@ const A = ({ href = "", children, ...rest }: React.AnchorHTMLAttributes<HTMLAnch
   );
 
 const Table = (props: React.TableHTMLAttributes<HTMLTableElement>) => (
-  <div className="not-prose my-8 overflow-x-auto rounded-xl border border-line">
+  <div className="not-prose relative my-8 overflow-x-auto rounded-xl border border-line">
     <table className="w-full min-w-[480px] border-collapse text-left text-sm [&_td]:border-t [&_td]:border-line [&_td]:px-4 [&_td]:py-3 [&_td]:text-muted [&_th]:bg-surface-2 [&_th]:px-4 [&_th]:py-3 [&_th]:font-medium [&_th]:text-fg" {...props} />
   </div>
 );
