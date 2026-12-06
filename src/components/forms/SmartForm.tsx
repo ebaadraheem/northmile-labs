@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Icon } from "@/components/ui/Icon";
 import { cn } from "@/lib/utils";
+import { submitForm } from "@/lib/submitForm";
 
 export type Field =
   | { type: "text" | "email" | "tel" | "url"; name: string; label: string; required?: boolean; placeholder?: string; autoComplete?: string; half?: boolean }
@@ -70,15 +71,8 @@ export function SmartForm({
       return;
     }
     setStatus("submitting");
-    const payload: Record<string, string> = { _form: formName, _elapsed: String(Date.now() - startedAt.current) };
-    data.forEach((v, k) => (payload[k] = String(v)));
     try {
-      const res = await fetch("/api/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) throw new Error((await res.json().catch(() => ({})))?.error ?? "Something went wrong.");
+      await submitForm(formName, data, Date.now() - startedAt.current);
       router.push(`/thank-you?form=${formName}`);
     } catch (err) {
       setStatus("error");

@@ -63,14 +63,14 @@ The same values appear in several files, so search and replace across all of the
 - [ ] `<Screenshot label="…" />` placeholders: replace with real images once demos are built, or keep the placeholders
 - [ ] When real client projects launch, add them with `demo: false` and measured results
 
-## I. Environment variables (Vercel → Settings → Environment Variables)
+## I. Environment variables (Cloudflare Pages → Settings → Variables and Secrets)
 - [ ] `NEXT_PUBLIC_SITE_URL=https://northmilelabs.com`
-- [ ] `FORM_PROVIDER` plus either `FORMSPREE_ENDPOINT`, or `RESEND_API_KEY` + `FORM_TO_EMAIL` + `FORM_FROM_EMAIL`
+- [ ] `NEXT_PUBLIC_FORMSPREE_ENDPOINT`
 - [ ] Optional: `NEXT_PUBLIC_ANALYTICS_PROVIDER` + Plausible domain or GA4 ID
 - [ ] Send a test submission from each form: contact, project brief and careers
 
 ## J. Final checks
-- [ ] Domain connected in Vercel (apex + www), SSL active
+- [ ] Domain connected in Cloudflare Pages (apex + www), SSL active
 - [ ] Sitemap submitted in Google Search Console
 - [ ] Click through every page in light **and** dark mode with nothing highlighted yellow
 - [ ] Run Lighthouse on `/`, `/services/ai-agents-automation` and `/contact`

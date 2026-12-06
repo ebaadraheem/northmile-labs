@@ -1,4 +1,5 @@
 import { ogSize, renderOg } from "@/lib/og";
+export const dynamic = "force-static";
 import { getAllPosts, getPost } from "@/lib/content";
 
 export const alt = "Northmile Labs insight";
