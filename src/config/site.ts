@@ -23,7 +23,7 @@ export const contact = {
   email: 'northmilelabs@gmail.com',
   whatsappNumber: '+92 326 5545081', // display format, e.g. +92 300 0000000
   whatsappLink: 'https://wa.me/923265545081', // e.g. https://wa.me/923000000000
-  bookingUrl: 'https://cal.com/northmile-labs' // e.g. https://cal.com/northmile/intro
+  bookingUrl: 'https://cal.com/northmile-labs/20-min-meeting' // e.g. https://cal.com/northmile/intro
 }
 
 export const social = {
