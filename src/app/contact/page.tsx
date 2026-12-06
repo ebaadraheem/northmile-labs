@@ -62,7 +62,7 @@ export default function ContactPage() {
                 <Icon name="clock" className="h-[18px] w-[18px] text-accent" /> Response time
               </p>
               <p className="mt-2 text-sm text-muted">
-                We reply {site.responseTime}. Working hours: {site.workingHours}.
+                We reply {site.responseTime}. {site.workingHours}.
               </p>
               <p className="mt-3 font-mono text-xs text-subtle">{site.location}</p>
             </div>

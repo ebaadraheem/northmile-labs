@@ -35,7 +35,7 @@ export const industries: Industry[] = [
     name: "Clinics & Healthcare Practices",
     icon: "clinic",
     summary: "AI reception, online booking and reminders that reduce missed calls and no-shows.",
-    metaDescription: "AI receptionists, online booking and patient communication for dental, medical and wellness clinics, built with HIPAA-aware vendors.",
+    metaDescription: "AI receptionists, online booking and patient communication for dental, medical and wellness clinics, designed to keep patient information secure.",
     problems: [
       "Front desk overwhelmed at peak times, so calls go to voicemail",
       "After-hours enquiries lost to the clinic down the road",

@@ -263,7 +263,7 @@ export const services: Service[] = [
       "Monthly report with recommendations",
     ],
     timeline: [
-      { label: "Onboarding and first calendar", value: "0–1 weeks" },
+      { label: "Onboarding and first calendar", value: "Within 1 week" },
       { label: "Ongoing", value: "Monthly, cancel with 30 days' notice" },
     ],
     tech: ["Meta Business Suite", "LinkedIn", "Figma", "Canva", "Scheduling tools"],

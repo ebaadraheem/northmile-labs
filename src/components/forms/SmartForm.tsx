@@ -91,8 +91,8 @@ export function SmartForm({
       {/* Honeypot: hidden from people and assistive tech; bots tend to fill it. */}
       <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
         <label>
-          Company website
-          <input type="text" name="company_website" tabIndex={-1} autoComplete="off" />
+          Leave this empty
+          <input type="text" name="hp_nm_check" tabIndex={-1} autoComplete="new-password" />
         </label>
       </div>
 

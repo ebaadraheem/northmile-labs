@@ -23,7 +23,7 @@ export const contact = {
   email: 'northmilelabs@gmail.com',
   whatsappNumber: '+92 326 5545081', // display format, e.g. +92 300 0000000
   whatsappLink: 'https://wa.me/923265545081', // e.g. https://wa.me/923000000000
-  bookingUrl: 'https://cal.com/northmile-labs' // e.g. https://cal.com/northmile/intro
+  bookingUrl: 'https://cal.com/northmile-labs/20-min-meeting' // e.g. https://cal.com/northmile/intro
 }
 
 export const social = {
@@ -49,7 +49,7 @@ export const founder = {
 export const papers = [
   {
     title:
-      'Token Savings Are Not Free: Retention and Call Costs of Four Memory Strategies',
+      'Token Savings Are Not Free: Retention and Call Costs of Different Memory Strategies',
     topic: 'Agent memory',
     summary:
       'How different memory designs for AI agents trade off what they remember against how many model calls and tokens they cost.',
@@ -84,13 +84,6 @@ export const payments = {
   schedule: '40% to start, 40% at beta, 20% on launch'
 }
 
-export const legal = {
-  entityName: '[LEGAL ENTITY NAME]',
-  registeredAddress: '[REGISTERED ADDRESS]',
-  governingLaw: '[GOVERNING LAW / JURISDICTION]',
-  privacyEmail: '[PRIVACY EMAIL@northmilelabs.com]',
-  lastUpdated: '[LAST UPDATED DATE]'
-}
 
 export const techStack = [
   'React',

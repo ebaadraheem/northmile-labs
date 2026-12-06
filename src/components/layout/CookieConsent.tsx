@@ -55,7 +55,7 @@ export function CookieConsent() {
           </Script>
         </>
       )}
-      {choice === null && (
+      {choice === null && provider !== "none" && (
         <div
           role="region"
           aria-label="Cookie consent"

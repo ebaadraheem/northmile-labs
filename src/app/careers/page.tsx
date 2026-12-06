@@ -27,7 +27,7 @@ export default function CareersPage() {
               {[
                 "Work you can show: a portfolio, GitHub or shipped products",
                 "Clear written English and reliable communication",
-                "Some overlap with US business hours",
+                "Some overlap with client time zones (US, UK, Europe or the Gulf)",
                 "Care for the details users notice, and the ones they don't",
                 "Paid fairly and on time, per project or by the hour",
               ].map((t) => (

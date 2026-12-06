@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title:
       'Northmile Labs | Software & AI agents that win customers and save time',
     description:
-      'Northmile Labs builds websites, apps and AI agents for small and mid-sized businesses, then launches and maintains them. Fixed quotes, you own the code, US-hours communication.',
+      'Northmile Labs builds websites, apps and AI agents for small and mid-sized businesses, then launches and maintains them. Fixed quotes, you own the code, and communication in your time zone.',
     path: '/'
   }),
   title: {
