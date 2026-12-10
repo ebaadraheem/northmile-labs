@@ -6,6 +6,7 @@ import { Reveal } from '@/components/ui/Reveal'
 import { Section, SectionHeader } from '@/components/ui/Section'
 import { JsonLd } from '@/components/ui/JsonLd'
 import { AgentFlow } from '@/components/sections/AgentFlow'
+import { CallDemoVideo } from '@/components/ui/CallDemoVideo'
 import { TechStrip } from '@/components/sections/TechStrip'
 import { ServiceCard } from '@/components/sections/ServiceCard'
 import { CaseStudyCard } from '@/components/sections/CaseStudyCard'
@@ -34,29 +35,6 @@ export const metadata: Metadata = {
       'Northmile Labs | Software & AI agents that win customers and save time'
   }
 }
-
-const receptionistSteps = [
-  {
-    n: '1',
-    title: 'A customer calls or messages',
-    body: 'By phone, web chat, SMS or WhatsApp, at any hour, including when your team is busy.'
-  },
-  {
-    n: '2',
-    title: 'The agent answers in seconds',
-    body: 'It uses your services, prices and policies to answer questions in a natural, friendly way.'
-  },
-  {
-    n: '3',
-    title: 'It qualifies and books',
-    body: 'It asks your qualifying questions, checks your live calendar and books the appointment.'
-  },
-  {
-    n: '4',
-    title: 'Your team stays in control',
-    body: 'You get a summary of every conversation. Urgent or complex cases go straight to a person.'
-  }
-]
 
 const processPreview = [
   {
@@ -184,10 +162,10 @@ export default function HomePage () {
           className='glow pointer-events-none absolute inset-0 opacity-60'
           aria-hidden
         />
-        <div className='container-x relative grid gap-14 lg:grid-cols-[1fr_1.1fr] lg:items-start'>
-          <div className='lg:sticky lg:top-28'>
+        <div className='container-x relative grid gap-14 lg:grid-cols-[1fr_1.15fr] lg:items-center'>
+          <div>
             <SectionHeader
-              eyebrow='Featured · AI receptionist'
+              eyebrow='Featured · AI receptionist · Real call'
               title='Stop losing customers to voicemail.'
               intro='Many callers who reach voicemail simply call the next business on the list. Our AI receptionist and lead agent answers missed calls and messages, qualifies the enquiry and books the appointment, 24 hours a day.'
             />
@@ -205,50 +183,33 @@ export default function HomePage () {
                   </li>
                 ))}
               </ul>
-              <div className='mt-9 flex flex-col gap-3 sm:flex-row'>
-                <ButtonLink href='/services/ai-agents-automation' arrow>
+              <div className='mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap'>
+                <ButtonLink
+                  href='/services/ai-agents-automation'
+                  arrow
+                  className='whitespace-nowrap'
+                >
                   How the AI receptionist works
                 </ButtonLink>
                 <ButtonLink
-                  href='/work/ai-receptionist-dental-clinic'
+                  href={booking}
                   variant='secondary'
+                  className='whitespace-nowrap'
                 >
-                  See the clinic demo
+                  Book a free 20-minute call
                 </ButtonLink>
               </div>
             </Reveal>
           </div>
-          <ol className='grid gap-4'>
-            {receptionistSteps.map((s, i) => (
-              <Reveal
-                as='li'
-                key={s.n}
-                delay={i * 0.06}
-                className='card flex gap-5 p-6'
-              >
-                <span className='flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-accent/40 bg-accent-soft font-mono text-sm text-accent'>
-                  {s.n}
-                </span>
-                <div>
-                  <h3 className='font-semibold text-fg'>{s.title}</h3>
-                  <p className='mt-1.5 text-sm leading-relaxed text-muted'>
-                    {s.body}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-            <Reveal
-              as='li'
-              delay={0.25}
-              className='rounded-2xl border border-dashed border-line-strong p-5 text-sm text-muted'
-            >
-              <span className='font-mono text-xs text-accent'>
-                Built to be reliable ·{' '}
-              </span>
-              Before your agent talks to a single customer, we test it against
-              hundreds of realistic conversations, including the awkward ones.
-            </Reveal>
-          </ol>
+          <Reveal delay={0.1}>
+            <CallDemoVideo
+              src='/videos/ai-receptionist-real-call.mp4'
+              poster='/videos/ai-receptionist-real-call-poster.webp'
+              label='A real call to our AI receptionist demo line, and the lead summary it sends to WhatsApp'
+              duration='1:51'
+              caption='Real call to our demo line, recorded on a phone. Lead summary delivered to WhatsApp.'
+            />
+          </Reveal>
         </div>
       </section>
 
